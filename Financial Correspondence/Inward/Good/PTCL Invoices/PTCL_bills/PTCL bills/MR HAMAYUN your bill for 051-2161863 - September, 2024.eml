@@ -1,0 +1,567 @@
+Delivered-To: avantlabs12@gmail.com
+Received: by 2002:ac0:eb8c:0:b0:321:d815:1f8d with SMTP id w12csp154464imt;
+        Thu, 3 Oct 2024 16:52:22 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IHU321/vezCBcAm1uIIVC9hAg8XHelzEYJgfdUu41Nuy98jPeawBQc/wm6kBsO4amwmF/4b
+X-Received: by 2002:a05:620a:2946:b0:7a6:75e6:3c21 with SMTP id af79cd13be357-7ae67e278ddmr743102185a.1.1727999541822;
+        Thu, 03 Oct 2024 16:52:21 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1727999541; cv=none;
+        d=google.com; s=arc-20240605;
+        b=K1BNfEO9OnBqORzi82BAA3+RrBGuax6MU7cIV38r5CWD2fH/FlLgmQHasvO9+QK4dv
+         Hw7os8Gzcl7/MrDOcqaTOtNvWlyTFnFpx6z+OGj7frkPW6vIsHMEtOnCwDzb6HrQ5bJM
+         dFI981+3oa70aDGzrnqt3UF1EGdljLvh03jJzttSP+BCMpU28hZ8Ki93I7rYV8BJcEn0
+         QQNwM8nlejFh1FCD3+g2sdV8pzKbc5Cl0mdoN2wj8YZTgoMJX5dMg3BF6u8MMBtVh3fD
+         o9clTP5rZr41YeV6sNnto5t5Xvkvl6iWnbfV74XJI1z63Vib6HmwbKBUitE0XT2JO/m/
+         mjEw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:subject:message-id:mime-version:from:date
+         :content-transfer-encoding:dkim-signature:dkim-signature;
+        bh=aWVchmZC/MBZ470v7CwK7Eu4sx60zzUevIS7NnM0LKQ=;
+        fh=E/Tu4b7IMxiVZmqvQZ6uYlMJVwTA3RoRFHQyHgRg94w=;
+        b=KvRkylEuTJ7bBIWnmiIDfUV6EuvpYnfpJCukjP0nOMg5RQawwz0/DlkbDayzisKPRy
+         /4p/wt6QGfg8hhxQf0BF5sMBCyaByYETYTgIboEaeYldWpCwjsN0TYZXdR3RYEn+ZPN+
+         GEdSvYkPtQeb0k9n4TuRYmUQiLGXL63BMp1GI0sF6sNvAQXLMQWMS/FkrkxpqvniHmC/
+         IXRChB2v34TUk37L4eNyXMAubXCY2wV8KNSjDq4qKBCgCyl1CpE7qM/rID1CVWIR1Nue
+         8iGHGBrdAKlGtkTEqw0/sSnT58jJ08rV048p6Yq606h4qYxvfYBc4o+b24vDR9e6rpAh
+         STCw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@ptcl.net.pk header.s=s1 header.b=K3ui9qT4;
+       dkim=pass header.i=@sendgrid.info header.s=smtpapi header.b=CQ6gVGTi;
+       spf=pass (google.com: domain of bounces+4728413-af09-avantlabs12=gmail.com@ecare.ptcl.net.pk designates 168.245.25.204 as permitted sender) smtp.mailfrom="bounces+4728413-af09-avantlabs12=gmail.com@ecare.ptcl.net.pk";
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=ptcl.net.pk
+Return-Path: <bounces+4728413-af09-avantlabs12=gmail.com@ecare.ptcl.net.pk>
+Received: from o2.ptr2360.ptcl.net.pk (o2.ptr2360.ptcl.net.pk. [168.245.25.204])
+        by mx.google.com with ESMTPS id af79cd13be357-7ae6b761abfsi212028685a.170.2024.10.03.16.52.21
+        for <avantlabs12@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Thu, 03 Oct 2024 16:52:21 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounces+4728413-af09-avantlabs12=gmail.com@ecare.ptcl.net.pk designates 168.245.25.204 as permitted sender) client-ip=168.245.25.204;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@ptcl.net.pk header.s=s1 header.b=K3ui9qT4;
+       dkim=pass header.i=@sendgrid.info header.s=smtpapi header.b=CQ6gVGTi;
+       spf=pass (google.com: domain of bounces+4728413-af09-avantlabs12=gmail.com@ecare.ptcl.net.pk designates 168.245.25.204 as permitted sender) smtp.mailfrom="bounces+4728413-af09-avantlabs12=gmail.com@ecare.ptcl.net.pk";
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=ptcl.net.pk
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=ptcl.net.pk;
+	h=content-transfer-encoding:content-type:from:mime-version:subject:
+	x-feedback-id:to:cc:content-type:from:subject:to;
+	s=s1; bh=aWVchmZC/MBZ470v7CwK7Eu4sx60zzUevIS7NnM0LKQ=;
+	b=K3ui9qT4ym3siTJUV1i5EMB6ACpnoRZGW9NXajkb/2Y/KNdh46/XDQc1/ImctnqKT76f
+	rdNXefbXPjlJvabsnf5qJJ9d7Nufs4vDhx6GrZNxP22ZACmPs0VCZgzspfHY2yRxlrQ1Cy
+	+VPf3zYmaN2SOZkErpiwKtmrV8BErkqEPG9lmjoxsDwyxn84WQ/hpJSJhDOJjr3cCvG7sz
+	8NwChxD6FzLkB0AJ+t+syfNznhsKy6D5xT+06SNjE6cQzx+rrUPCbaTihv4aRCUncpd4wt
+	aWAmFtJzfFY/IFECa1bQoN0YnOkrtH2U8LJQ3zlsocm8IS9C+rWWH2W/RsJnY0lw==
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=sendgrid.info;
+	h=content-transfer-encoding:content-type:from:mime-version:subject:
+	x-feedback-id:to:cc:content-type:from:subject:to;
+	s=smtpapi; bh=aWVchmZC/MBZ470v7CwK7Eu4sx60zzUevIS7NnM0LKQ=;
+	b=CQ6gVGTiyJUGmgYF01SnkoFqoUPgwzmyaKfRSOU6BKXsLh8iSbCAsGz6ic2ZsjlKW99+
+	UEintcztLOre1l28yw2tpvfVubKg248kTxY4pfMhRUv8huKS9JtvKdWgcJk7Q2YDVHE5Cc
+	21PrQ+Zd/thhVKSfAh73Zwa4/YSIGygJA=
+Received: by recvd-868695ff98-rcqkz with SMTP id recvd-868695ff98-rcqkz-1-66FF2E34-1
+	2024-10-03 23:52:19.980020471 +0000 UTC m=+1835730.840957297
+Received: from NDcyODQxMw (unknown)
+	by geopod-ismtpd-2 (SG) with HTTP
+	id QR2h5MTxTseRypqdmhYUaQ
+	Thu, 03 Oct 2024 23:52:19.853 +0000 (UTC)
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=us-ascii
+Date: Thu, 03 Oct 2024 23:52:20 +0000 (UTC)
+From: PTCL eBILL <ebill@ptcl.net.pk>
+Mime-Version: 1.0
+Message-ID: <QR2h5MTxTseRypqdmhYUaQ@geopod-ismtpd-2>
+Subject: 'MR HAMAYUN' your bill for '051-2161863' - September, 2024
+X-Feedback-ID: 4728413:SG
+X-SG-EID: 
+ =?us-ascii?Q?u001=2Em3xuk032kG+kOWm6870eAcWvYlL899jRdHVYCDbEOoE5fJ8AKlQYCQtm4?=
+ =?us-ascii?Q?jSM10lgo5NrNf1p0OhS4HOcY8bt89P2rQnIykwL?=
+ =?us-ascii?Q?+A1kwPfJJWhgAXbd1IgZeIrrgofN8+wODLQAqr9?=
+ =?us-ascii?Q?xNR3R4iVkPshbrkt6CXMj7aTVwzgfaC166v0Lsf?=
+ =?us-ascii?Q?chC8QcvyPLnIn6R8jCt24DwPSY6QA9sD70rt7om?=
+ =?us-ascii?Q?mLwFPDefhdIVG8vO7vLvH8=3D?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprCAf2TSkkcsbWsXt?=
+ =?us-ascii?Q?+6pnbIhGNIZ6CemMZu4u2xb=2FCINFstrNCrpYXJM?=
+ =?us-ascii?Q?0L9j9=2Fntn7kXCEUytqDyFzweN+kcICnOln1bMt2?=
+ =?us-ascii?Q?PbiMplI9PfgrUfKEPq3n8UhfbQGnGjBn+mW0lzE?=
+ =?us-ascii?Q?v73DMDpMjJEKwb3DWcr0OlpYf+dpTslkSSCTx7U?=
+ =?us-ascii?Q?7zJfNZYU94gHS3Ju=2FlbDq=2F9SPkiXSgwIr4s=2FoNH?=
+ =?us-ascii?Q?Ta1t?=
+To: avantlabs12@gmail.com
+X-Entity-ID: u001.+44YpMKEmS7PV/FUqGANjw==
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.=
+w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"><html><head> <title></title> =
+<meta http-equiv=3D"Content-Type" content=3D"text/html;charset=3DUTF-8"/> <=
+style type=3D"text/css">  a {text-decoration:none} </style></head><body tex=
+t=3D"#000000" link=3D"#000000" alink=3D"#000000" vlink=3D"#000000"><table w=
+idth=3D"100%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0"><tr><td widt=
+h=3D"50%">&nbsp;</td><td align=3D"center"><a name=3D"JR_PAGE_ANCHOR_0_1"></=
+a><table class=3D"jrPage" cellpadding=3D"0" cellspacing=3D"0" border=3D"0" =
+style=3D"width:746px;font-family:Arial;table-layout:fixed;border-collapse:c=
+ollapse;background-color:white;background-repeat:no-repeat;background-posit=
+ion:center top;" background=3D'https://ptcl.com.pk/images/CBS/wave2.jpg'><t=
+r style=3D"height:0"><td style=3D"width:1px"></td><td style=3D"width:244px"=
+></td><td style=3D"width:45px"></td><td style=3D"width:32px"></td><td style=
+=3D"width:100px"></td><td style=3D"width:128px"></td><td style=3D"width:134=
+px"></td><td style=3D"width:61px"></td><td style=3D"width:1px"></td></tr><t=
+r style=3D"height:734px"><td colspan=3D"9"><div style=3D"width:100%;height:=
+100%;position:relative;"><div style=3D"position:absolute;overflow:hidden;wi=
+dth:100%;height:100%;"><table cellpadding=3D"0" cellspacing=3D"0" border=3D=
+"0" style=3D"width:100%;font-family:Arial;table-layout:fixed;border-collaps=
+e:collapse;"><tr style=3D"height:0"><td style=3D"width:746px"></td></tr><!-=
+- <tr style=3D"height:442px"> --><!-- <td style=3D"background-color:#FFFFFF=
+;"> --><!-- <div style=3D'width:746px;height:442px;background-color:#FFFFFF=
+;overflow:hidden;'><img src=3D'https://ptcl.com.pk/images/CBS/wave2.jpg' wi=
+dth=3D'746' height=3D'442'/></div></td> --><!-- </tr> --></table></div><div=
+ style=3D"position:relative;width:100%;height:100%; "><table cellpadding=3D=
+"0" cellspacing=3D"0" border=3D"0" style=3D"width:100%;font-family:Arial;ta=
+ble-layout:fixed;border-collapse:collapse;"><tr style=3D"height:0"><td styl=
+e=3D"width:1px"></td><td style=3D"width:109px"></td><td style=3D"width:20px=
+"></td><td style=3D"width:23px"></td><td style=3D"width:2px"></td><td style=
+=3D"width:71px"></td><td style=3D"width:18px"></td><td style=3D"width:7px">=
+</td><td style=3D"width:98px"></td><td style=3D"width:73px"></td><td style=
+=3D"width:73px"></td><td style=3D"width:6px"></td><td style=3D"width:91px">=
+</td><td style=3D"width:50px"></td><td style=3D"width:102px"></td><td style=
+=3D"width:1px"></td><td style=3D"width:1px"></td></tr><tr style=3D"height:2=
+0px"><td colspan=3D"9" style=3D"background-color:#01652F; "></td><td rowspa=
+n=3D"20"></td><td colspan=3D"7"></td></tr><tr style=3D"height:34px"><td col=
+span=3D"2" rowspan=3D"5" style=3D"background-color:#FFFFFF;"><div style=3D'=
+width:110px;height:70px;background-color:#FFFFFF;overflow:hidden;'><img src=
+=3D'https://ptcl.com.pk/images/CBS/ptcl_logo.jpg' width=3D'110' height=3D'7=
+0'/></div></td><td colspan=3D"2"></td><td colspan=3D"5" rowspan=3D"2" style=
+=3D" "><span style=3D"font-size:12px;line-height:1.15;font-weight:bold;">Pa=
+kistan Telecommunication <br/>Company Limited</span></td><td colspan=3D"7" =
+style=3D" text-align:center;"><span style=3D"font-size:24px;line-height:1.1=
+5;font-weight:bold;">INVOICE</span></td></tr><tr style=3D"height:4px"><td c=
+olspan=3D"2"></td><td colspan=3D"7" rowspan=3D"3" style=3D"border:2px solid=
+ #308156; text-align:center;"><span style=3D"font-size:22px;line-height:1.1=
+5;font-weight:bold;">051-2161863</span></td></tr><tr style=3D"height:16px">=
+<td colspan=3D"2"></td><td colspan=3D"2" style=3D" "><span style=3D"font-si=
+ze:12px;line-height:1.15;font-weight:bold;">PTCL STN:</span></td><td colspa=
+n=3D"3" style=3D" "><span style=3D"font-size:12px;line-height:1.15;">070185=
+17013496</span></td></tr><tr style=3D"height:7px"><td colspan=3D"2"></td><t=
+d colspan=3D"2" rowspan=3D"2"><span style=3D"font-size:12px;line-height:1.1=
+5;font-weight:bold;">PTCL NTN:</span></td><td colspan=3D"3" rowspan=3D"2"><=
+span style=3D"font-size:12px;line-height:1.15;">0801599-6</span></td></tr><=
+tr style=3D"height:9px"><td colspan=3D"2"></td><td colspan=3D"7" rowspan=3D=
+"2" style=3D" vertical-align:bottom;"><span style=3D"font-size:12px;line-he=
+ight:1.15;">&nbsp;Invoice # 900000123171202</span></td></tr><tr style=3D"he=
+ight:15px"><td colspan=3D"2" rowspan=3D"2" style=3D"background-color:#FFFFF=
+F;"><div style=3D'width:110px;height:20px;background-color:#FFFFFF;overflow=
+:hidden;'><a href=3D'http://url1545.ptcl.net.pk/ls/click?upn=3Du001.XQUVBEs=
+N5FD6O4S54THMN6COmrLrwGB9MGzxkyFI-2BVyy-2BTpN5-2FfuOfG5HxlF0OGqEKpxHVYhvBGf=
+qIjP9R6eMSL1oGO-2FKrPuTbGC9elPkeFLzoP-2FnIZnD7LR1zJvAJuFloTm_5ETSQ8-2F-2BX5=
+N0V8mn3M-2Fxw58ZnCdFPshJvTfQhxl9BffspB4Jh-2B2rvbfMLdH2cvKyTOygcfVmoye8XRQYU=
+Lg88vFvgw6JOiHr2o-2B5rN8221bhoRQKwhvFJKKzD4QAGH88iUMY94rVJixr3GOYSuwfavYtGq=
+BJ4dKwx2T7bwSGXOZsYYEKReS2T-2FI-2FcLVss4bJ-2BeVf0oL8ICrCGDeeWuajaUUC-2B9-2B=
+qwN25ryerEG-2Fq1vYNh91EIP1zuZegxHxA1KMuDP1WsFisduuLUkztrVxm-2FoYnDhkEjFXsVV=
+yOrzso71dTZYHlWCj7jNl-2FCsvIPgFVbKVog2QqKLGfombC7-2BcEu2F2Tn0JQqkbHxMfH9SL3=
+GvrtHOQC81pRfIXEnlgOXY8ISLYo6XYhGxMaaVxqqt1WTF-2FW2UtA8KgRQWnrTuVVaA-3D' id=
+=3D'ptcl_link'><span style=3D' font-size:10px;line-height:1.15;font-weight:=
+bold;'>www.ptcl.com.pk</span></a></div></td><td colspan=3D"2"></td><td cols=
+pan=3D"5" rowspan=3D"2" style=3D"background-color:#01652F; "><span style=3D=
+"color:#FFFFFF;font-size:12px;line-height:1.15;font-weight:bold;">&nbsp;SAY=
+ NO TO CORRUPTION</span></td></tr><tr style=3D"height:5px"><td colspan=3D"2=
+"></td><td colspan=3D"7" rowspan=3D"3" style=3D"background-color:#FFFFFF; "=
+><span style=3D"font-size:12px;line-height:1.15;">&nbsp;Issue Date:01-10-20=
+24</span></td></tr><tr style=3D"height:7px"><td colspan=3D"9"></td></tr><tr=
+ style=3D"height:12px"><td></td><td colspan=3D"8" rowspan=3D"8" style=3D"ba=
+ckground-color:#ffffff;border:1px solid #01652f;border-radius:4px;"><!-- <d=
+iv style=3D"width:100%;height:100%;position:relative;"> --><!-- <div style=
+=3D"position:absolute;overflow:hidden;width:100%;height:100%;"> --><!-- <ta=
+ble cellpadding=3D"0" cellspacing=3D"0" border=3D"0" style=3D"width:100%;fo=
+nt-family:Arial;table-layout:fixed;border-collapse:collapse;"> --><!-- <tr =
+style=3D"height:0"> --><!-- <td style=3D"width:348px"></td> --><!-- </tr> -=
+-><!-- <tr style=3D"height:154px"> --><!-- <td> --><!-- <svg height=3D"154"=
+ width=3D"348"><rect x=3D"0.5" y=3D"0.5" rx=3D"12" ry=3D"12" height=3D"153.=
+0" width=3D"347.0" style=3D"fill:#FFFFFF;stroke:#01652F;stroke-width:1.0;"/=
+></svg></td> --><!-- </tr> --><!-- </table> --><!-- </div> --><!-- <div sty=
+le=3D"position:relative;width:100%;height:100%; "> --><table cellpadding=3D=
+"0" cellspacing=3D"0" border=3D"0" style=3D"width:100%;font-family:Arial;ta=
+ble-layout:fixed;border-collapse:collapse;"><tr style=3D"height:0"><td styl=
+e=3D"width:9px"></td><td style=3D"width:330px"></td><td style=3D"width:9px"=
+></td></tr><tr style=3D"height:12px"><td colspan=3D"3"></td></tr><tr style=
+=3D"height:47px"><td></td><td style=3D" "><span style=3D"font-size:12px;lin=
+e-height:1.15;font-weight:bold;">MR HAMAYUN</span></td><td></td></tr><tr st=
+yle=3D"height:84px"><td></td><td style=3D"background-color:#FFFFFF;"><div s=
+tyle=3D'width:330px;height:84px;background-color:#FFFFFF;overflow:hidden;'>=
+<span style=3D' font-size:12px;line-height:1.15;' id=3D'LONGSTR'></br>HOUSE=
+ NO 374A G FLOOR STREET NO </br>SECTOR F-17/3 TARNOL Islamabad ICT </span><=
+/div></td><td></td></tr><tr style=3D"height:11px"><td colspan=3D"3"></td></=
+tr></table><!-- </div> --><!-- </div> --></td></tr><tr style=3D"height:7px"=
+><td></td><td colspan=3D"7"></td></tr><tr style=3D"height:20px"><td></td><t=
+d colspan=3D"3" style=3D"background-color:#A6CE39;border:2px solid #FFFFFF;=
+ "><span style=3D"font-size:12px;line-height:1.15;">&nbsp;Account ID/ESN</s=
+pan></td><td colspan=3D"2" style=3D"background-color:#EBF4DF;border:2px sol=
+id #FFFFFF; "><span style=3D"font-size:12px;line-height:1.15;">100006825108=
+</span></td><td colspan=3D"2"></td></tr><tr style=3D"height:20px"><td></td>=
+<td colspan=3D"3" style=3D"background-color:#A6CE39;border:2px solid #FFFFF=
+F; "><span style=3D"font-size:12px;line-height:1.15;">&nbsp;Billing Month</=
+span></td><td colspan=3D"2" style=3D"background-color:#EBF4DF;border:2px so=
+lid #FFFFFF; "><span style=3D"font-size:12px;line-height:1.15;">Sep. 2024</=
+span></td><td colspan=3D"2"></td></tr><tr style=3D"height:20px"><td></td><t=
+d colspan=3D"3" style=3D"background-color:#01652F;border:2px solid #FFFFFF;=
+ "><span style=3D"color:#FFFFFF;font-size:12px;line-height:1.15;font-weight=
+:bold;">&nbsp;Amount Due</span></td><td colspan=3D"2" style=3D"background-c=
+olor:#EBF4DF;border:2px solid #FFFFFF; "><span style=3D"font-size:12px;line=
+-height:1.15;font-weight:bold;">Rs. 6,100.00</span></td><td colspan=3D"2"><=
+/td></tr><tr style=3D"height:20px"><td></td><td colspan=3D"3" style=3D"back=
+ground-color:#01652F;border:2px solid #FFFFFF; "><span style=3D"color:#FFFF=
+FF;font-size:12px;line-height:1.15;font-weight:bold;">&nbsp;Due Date</span>=
+</td><td colspan=3D"2" style=3D"background-color:#EBF4DF;border:2px solid #=
+FFFFFF; "><span style=3D"font-size:12px;line-height:1.15;font-weight:bold;"=
+>21-10-2024</span></td><td colspan=3D"2"></td></tr><tr style=3D"height:20px=
+"><td></td><td colspan=3D"3" style=3D"background-color:#A6CE39;border:2px s=
+olid #FFFFFF; "><span style=3D"font-size:12px;line-height:1.15;">&nbsp;Amou=
+nt After Due Date</span></td><td colspan=3D"2" style=3D"background-color:#E=
+BF4DF;border:2px solid #FFFFFF; "><span style=3D"font-size:12px;line-height=
+:1.15;">Rs. 6,410.00</span></td><td colspan=3D"2"></td></tr><tr style=3D"he=
+ight:35px"><td></td><td colspan=3D"5" rowspan=3D"3" style=3D"background-col=
+or:#FFFFFF;"><div style=3D'width:322px;height:66px;background-color:#FFFFFF=
+;overflow:hidden;'><span style=3D' color:#FFFFFF;font-size:12px;line-height=
+:1.15;font-weight:bold;'>   =20
+                    <table class=3D'jrPage' cellpadding=3D'0' style=3D'widt=
+h:100%;margin-top:-7px;'>
+                    <tbody>
+                        <tr style=3D'height:0'>
+                        <td style=3D'width:145px'> </td>
+                        <td style=3D'width:1px'> </td>
+                        <td style=3D'width:12px'> </td>
+                        <td style=3D'width:1px'> </td>
+                        </tr><tr valign=3D'top' style=3D'height:20px'>
+                        <td colspan=3D'6' height=3D'0' align=3D'left' valig=
+n=3D'middle' bgcolor=3D'#A6CE39' style=3D'border-bottom: 2px solid #ffffff;=
+border-right: 2px solid #ffffff; padding-left: 6px; font-size:12px; font-we=
+ight: bold;'>Pay Now</td>
+                        <td colspan=3D'6' align=3D'left' valign=3D'middle' =
+style=3D'background-color:#ebf4df;font-size:12px; padding-left: 6px;'><a st=
+yle=3D'background-color: #01652f;color: white;padding: 1px 16px;border-radi=
+us: 3px;text-align: center;text-decoration: none;display: inline-block;' hr=
+ef=3D'http://url1545.ptcl.net.pk/ls/click?upn=3Du001.XQUVBEsN5FD6O4S54THMN3=
+ErTPzRiQOkN3NKh2UDhKEeKPW7qw4nU7mFppUcAZrjiU07pgZKeu-2BHLSUnq9Ycx9OoR2Q3xRc=
+R7HeeWPv5d40RgbBwSaKXX1QXEUzrB-2F9Ve7mNGimLAxGqiNUA4ncPjh9duwr0-2FGwLcfSs0c=
+rxCzE-3DE0pO_5ETSQ8-2F-2BX5N0V8mn3M-2Fxw58ZnCdFPshJvTfQhxl9BffspB4Jh-2B2rvb=
+fMLdH2cvKyTOygcfVmoye8XRQYULg88vFvgw6JOiHr2o-2B5rN8221bhoRQKwhvFJKKzD4QAGH8=
+8iUMY94rVJixr3GOYSuwfavYtGqBJ4dKwx2T7bwSGXOZsYYEKReS2T-2FI-2FcLVss4bJ-2BeVf=
+0oL8ICrCGDeeWuajaUUC-2B9-2BqwN25ryerEG-2Fq1vYNh91EIP1zuZegxHxA1KMuDP1WsFisd=
+uuLUkztrVxm-2Fmnqk23F7lpouGXOe8Mn1WhGw5USLgRx6kLbxi1WonaTjQJjrSRzmjkiTMKVeO=
+vc5Wo5cXCjG7mhvy5JLVoTAN5FfeLkPdiPMlbltjLoiEYQCcM-2FCvy4X7BXF10dxlKzwkvOi34=
+KBrNdrXV18e9U4qU-3D'>Click here</a></td>
+                      </tr><tr>
+                            <td></td>
+                            <td></td>
+                          </tr>
+                          </tbody>
+                        </table></span></div></td><td colspan=3D"2"></td></=
+tr><tr style=3D"height:3px"><td colspan=3D"9"></td><td colspan=3D"2"></td><=
+/tr><tr style=3D"height:28px"><td colspan=3D"9" rowspan=3D"2" style=3D" "><=
+span style=3D"font-size:12px;line-height:1.15;">Customer NTN/STN/CNIC:&nbsp=
+;6110157738697</span></td><td colspan=3D"2"></td></tr><tr style=3D"height:1=
+px"><td colspan=3D"7"></td></tr><tr style=3D"height:1px"><td colspan=3D"17"=
+></td></tr><tr style=3D"height:1px"><td colspan=3D"11" rowspan=3D"2" style=
+=3D"background-color:#01652F; "><span style=3D"color:#FFFFFF;font-size:16px=
+;line-height:1.15;font-weight:bold;">&nbsp;SERVICES DETAIL</span></td><td><=
+/td><td colspan=3D"5" rowspan=3D"2" style=3D"background-color:#01652F; "><s=
+pan style=3D"color:#FFFFFF;font-size:16px;line-height:1.15;font-weight:bold=
+;">&nbsp;BILL SUMMARY</span></td></tr><tr style=3D"height:26px"><td rowspan=
+=3D"23"></td></tr><tr style=3D"height:7px"><td colspan=3D"7"></td><td rowsp=
+an=3D"22"></td><td colspan=3D"3"></td><td colspan=3D"5"></td></tr><tr style=
+=3D"height:19px"><td colspan=3D"7" style=3D"background-color:#A6CE39; "><sp=
+an style=3D"color:#FFFFFF;font-size:12px;line-height:1.15;font-weight:bold;=
+">&nbsp;TELEPHONE</span></td><td colspan=3D"3" style=3D"background-color:#B=
+28ABF; "><span style=3D"color:#FFFFFF;font-size:12px;line-height:1.15;font-=
+weight:bold;">&nbsp;TV</span></td><td colspan=3D"2" style=3D" vertical-alig=
+n:bottom;"><span style=3D"font-size:12px;line-height:1.1;">Telephone</span>=
+</td><td colspan=3D"3" style=3D"background-color:#EBF4DF; vertical-align:bo=
+ttom;text-align:right;"><span style=3D"font-size:12px;line-height:1.1;">Rs.=
+ 0.00</span></td></tr><tr style=3D"height:18px"><td colspan=3D"5" style=3D"=
+border-top:1px solid #000000;border-bottom:1px solid #000000; "><span style=
+=3D"font-size:12px;line-height:1.15;font-weight:bold;">Basic</span></td><td=
+ colspan=3D"2" style=3D"border-top:1px solid #000000;border-bottom:1px soli=
+d #000000; "></td><td colspan=3D"3" rowspan=3D"13" style=3D"background-colo=
+r:#FFFFFF;"><div style=3D'width:244px;height:235px;background-color:#FFFFFF=
+;overflow:hidden;'><span style=3D' font-size:12px;line-height:18px;' id=3D'=
+LONGSTR'></br>Watch Live TV, movies and dramas with </br>Play, Pause and Re=
+wind options on </br>PTCL Shoq TV. </span></div></td><td colspan=3D"2" styl=
+e=3D" "><span style=3D"font-size:12px;line-height:1.1;">Bundle</span></td><=
+td colspan=3D"3" style=3D"background-color:#EBF4DF; text-align:right;"><spa=
+n style=3D"font-size:12px;line-height:1.1;">Rs. 4,599.00</span></td></tr><t=
+r style=3D"height:18px"><td colspan=3D"7"></td><td colspan=3D"2" style=3D" =
+"><span style=3D"font-size:12px;line-height:1.1;">CHARJI/UFONE BLAZE</span>=
+</td><td colspan=3D"3" style=3D"background-color:#EBF4DF; text-align:right;=
+"><span style=3D"font-size:12px;line-height:1.1;">Rs. 0.00</span></td></tr>=
+<tr style=3D"height:18px"><td colspan=3D"7"></td><td colspan=3D"2" style=3D=
+" "><span style=3D"font-size:12px;line-height:1.1;">&nbsp;TV</span></td><td=
+ colspan=3D"3" style=3D"background-color:#EBF4DF; text-align:right;"><span =
+style=3D"font-size:12px;line-height:1.1;">Rs. 0.00</span></td></tr><tr styl=
+e=3D"height:18px"><td colspan=3D"7"></td><td colspan=3D"2" style=3D" "><spa=
+n style=3D"font-size:12px;line-height:1.1;">VAS/Paper Bill</span></td><td c=
+olspan=3D"3" style=3D"background-color:#EBF4DF; text-align:right;"><span st=
+yle=3D"font-size:12px;line-height:1.1;">Rs. 0.00</span></td></tr><tr style=
+=3D"height:18px"><td colspan=3D"7"></td><td colspan=3D"2" style=3D" "><span=
+ style=3D"font-size:12px;line-height:1.1;">&nbsp;Discount</span></td><td co=
+lspan=3D"3" style=3D"background-color:#EBF4DF; text-align:right;"><span sty=
+le=3D"font-size:12px;line-height:1.1;">Rs. 0.00</span></td></tr><tr style=
+=3D"height:18px"><td colspan=3D"7"></td><td colspan=3D"2" style=3D" "><span=
+ style=3D"font-size:12px;line-height:1.1;">&nbsp;Adjustment</span></td><td =
+colspan=3D"3" style=3D"background-color:#EBF4DF; text-align:right;"><span s=
+tyle=3D"font-size:12px;line-height:1.1;">Rs. 0.00</span></td></tr><tr style=
+=3D"height:18px"><td colspan=3D"7"></td><td colspan=3D"2" style=3D"border-t=
+op:1px solid #000000;border-bottom:1px solid #000000; "><span style=3D"font=
+-size:12px;line-height:1.15;font-weight:bold;">&nbsp;Total Service Charges<=
+/span></td><td colspan=3D"3" style=3D"background-color:#EBF4DF;border-top:1=
+px solid #000000;border-bottom:1px solid #000000; text-align:right;"><span =
+style=3D"font-size:12px;line-height:1.15;font-weight:bold;">Rs. 4,599.00</s=
+pan></td></tr><tr style=3D"height:18px"><td colspan=3D"7"></td><td colspan=
+=3D"2" style=3D" "><span style=3D"font-size:12px;line-height:1.1;">&nbsp;Ar=
+rears</span></td><td colspan=3D"3" style=3D"background-color:#EBF4DF; text-=
+align:right;"><span style=3D"font-size:12px;line-height:1.1;">Rs. -4.66</sp=
+an></td></tr><tr style=3D"height:18px"><td colspan=3D"7"></td><td colspan=
+=3D"2" style=3D" "><span style=3D"font-size:12px;line-height:1.1;">&nbsp;Cr=
+edit</span></td><td colspan=3D"3" style=3D"background-color:#EBF4DF; text-a=
+lign:right;"><span style=3D"font-size:12px;line-height:1.1;">Rs. 4.76</span=
+></td></tr><tr style=3D"height:18px"><td colspan=3D"7"></td><td colspan=3D"=
+2" style=3D" "><span style=3D"font-size:12px;line-height:1.1;">&nbsp;Servic=
+e Tax*</span></td><td colspan=3D"3" style=3D"background-color:#EBF4DF; text=
+-align:right;"><span style=3D"font-size:12px;line-height:1.1;">Rs. 865.31</=
+span></td></tr><tr style=3D"height:18px"><td colspan=3D"7"></td><td colspan=
+=3D"2" style=3D" "><span style=3D"font-size:12px;line-height:1.1;">&nbsp;W.=
+H.Tax*</span></td><td colspan=3D"3" style=3D"background-color:#EBF4DF; text=
+-align:right;"><span style=3D"font-size:12px;line-height:1.1;">Rs. 645.12</=
+span></td></tr><tr style=3D"height:18px"><td colspan=3D"7"></td><td colspan=
+=3D"2" style=3D" "><span style=3D"font-size:12px;line-height:1.1;">&nbsp;La=
+te Pay Surcharge</span></td><td colspan=3D"3" style=3D"background-color:#EB=
+F4DF; text-align:right;"><span style=3D"font-size:12px;line-height:1.1;">Rs=
+. 0.00</span></td></tr><tr style=3D"height:19px"><td colspan=3D"3" style=3D=
+"border-top:1px solid #000000;border-bottom:1px solid #000000; "><span styl=
+e=3D"font-size:12px;line-height:1.15;font-weight:bold;">&nbsp;Total:</span>=
+</td><td colspan=3D"4" style=3D"border-top:1px solid #000000;border-bottom:=
+1px solid #000000; text-align:right;"><span style=3D"font-size:12px;line-he=
+ight:1.15;font-weight:bold;">Rs. 0.00</span></td><td colspan=3D"2" style=3D=
+"border-top:1px solid #000000;border-bottom:1px solid #000000; "><span styl=
+e=3D"font-size:12px;line-height:1.15;font-weight:bold;">&nbsp;Grand Total</=
+span></td><td colspan=3D"3" style=3D"background-color:#EBF4DF;border-top:1p=
+x solid #000000;border-bottom:1px solid #000000; text-align:right;"><span s=
+tyle=3D"font-size:12px;line-height:1.15;font-weight:bold;">Rs. 6,100.00</sp=
+an></td></tr><tr style=3D"height:8px"><td colspan=3D"7"></td><td colspan=3D=
+"3"></td><td colspan=3D"5"></td></tr><tr style=3D"height:19px"><td colspan=
+=3D"7" style=3D"background-color:#008FD5; "><span style=3D"color:#FFFFFF;fo=
+nt-size:12px;line-height:1.15;font-weight:bold;">&nbsp;Bundle</span></td><t=
+d colspan=3D"3" style=3D"background-color:#D1A22C; "><span style=3D"color:#=
+FFFFFF;font-size:12px;line-height:1.15;font-weight:bold;">&nbsp;CHARJI/UFON=
+E BLAZE</span></td><td colspan=3D"4" style=3D"background-color:#FFFFFF; "><=
+/td><td></td></tr><tr style=3D"height:19px"><td colspan=3D"5" style=3D"bord=
+er-top:1px solid #000000;border-bottom:1px solid #000000; "><span style=3D"=
+font-size:12px;line-height:1.15;font-weight:bold;">40 Mbps</span></td><td c=
+olspan=3D"2" style=3D"border-top:1px solid #000000;border-bottom:1px solid =
+#000000; text-align:right;"><span style=3D"font-size:12px;line-height:1.15;=
+font-weight:bold;">Rs. 4,599.00</span></td><td colspan=3D"3" rowspan=3D"4" =
+style=3D"background-color:#FFFFFF;"><div style=3D'width:244px;height:114px;=
+background-color:#FFFFFF;overflow:hidden;'><span style=3D' font-size:12px;l=
+ine-height:19px;' id=3D'LONGSTR'></br>Get your Ufone 4G Blaze now on </br>c=
+onvenient monthly installments with </br>affordable monthly package and </b=
+r>Landline Billing. </span></div></td><td colspan=3D"5"></td></tr><tr style=
+=3D"height:19px"><td colspan=3D"7" style=3D" "><span style=3D"font-size:12p=
+x;line-height:1.15;">&nbsp;Usage:&nbsp;1036.40 GB</span></td><td colspan=3D=
+"5"></td></tr><tr style=3D"height:57px"><td colspan=3D"7"></td><td colspan=
+=3D"5"></td></tr><tr style=3D"height:19px"><td colspan=3D"3" style=3D"borde=
+r-top:1px solid #000000;border-bottom:1px solid #000000; "><span style=3D"f=
+ont-size:12px;line-height:1.15;font-weight:bold;">&nbsp;Total:</span></td><=
+td colspan=3D"4" style=3D"border-top:1px solid #000000;border-bottom:1px so=
+lid #000000; text-align:right;"><span style=3D"font-size:12px;line-height:1=
+.15;font-weight:bold;">Rs. 4,599.00</span></td><td colspan=3D"5"></td></tr>=
+<tr style=3D"height:1px"><td colspan=3D"7"></td><td colspan=3D"3"></td><td =
+colspan=3D"5"></td></tr></table></div></div></td></tr><tr style=3D"height:8=
+px"><td colspan=3D"9"></td></tr><tr style=3D"height:46px"><td></td><td cols=
+pan=3D"8" style=3D"background-color:#EBF4DF;border:3px solid #FFFFFF; text-=
+align:center;"><span style=3D"font-size:12px;line-height:1.15;">Experience =
+200+ live TV channels, latest movies, cartoons, series, and live sports mat=
+ches with play and pause features. Call 1218 to order now!</span></td></tr>=
+<tr style=3D"height:3px"><td colspan=3D"9"></td></tr><tr style=3D"height:1p=
+x"><td></td><td colspan=3D"8" style=3D"border-top:1px solid #01652F;"></td>=
+</tr><tr style=3D"height:5px"><td colspan=3D"9"></td></tr><tr style=3D"heig=
+ht:221px"><td colspan=3D"8"><div style=3D'width:745px;height:221px;backgrou=
+nd-color:#FFFFFF;overflow:hidden;'><a href=3D'http://url1545.ptcl.net.pk/ls=
+/click?upn=3Du001.XQUVBEsN5FD6O4S54THMNy-2BWJmW1D9jXleDyEUtxYF0D24n5OMvegxA=
+dhiylSIac59PvbhK4LKFhnQXo2eWyiaSkJiQoHeMl4COwGwsrzFtBgXBTt-2BnT-2F5IdvWug8M=
+h48e5kwDPsXLdUbBCxEAXYVytCgY9DDOBp-2BA-2F4bQRea-2FY-3DykOo_5ETSQ8-2F-2BX5N0=
+V8mn3M-2Fxw58ZnCdFPshJvTfQhxl9BffspB4Jh-2B2rvbfMLdH2cvKyTOygcfVmoye8XRQYULg=
+88vFvgw6JOiHr2o-2B5rN8221bhoRQKwhvFJKKzD4QAGH88iUMY94rVJixr3GOYSuwfavYtGqBJ=
+4dKwx2T7bwSGXOZsYYEKReS2T-2FI-2FcLVss4bJ-2BeVf0oL8ICrCGDeeWuajaUUC-2B9-2Bqw=
+N25ryerEG-2Fq1vYNh91EIP1zuZegxHxA1KMuDP1WsFisduuLUkztrVxm-2FhUX3UURa2dLwRwX=
+TAU-2BmCAALavPu-2BDGDAFqi1LEUMwMRKT4iRhuq-2FTqqdS-2BN-2FkVhUO5z-2B0zyvIpQtR=
+roUUQ3VtswtBt6seH2pQHAU-2FEOJR6ZIojMWGFVatXHsrjtMi7dOInHYLdcqil-2BoV73wmNjv=
+4-3D' id=3D'ptcl_link' ><img src=3D'https://ptcl.com.pk/Images/CBS/Ads/EBil=
+l_Ad_Sep_2024.jpg' width=3D'745' height=3D'221'></a></div></td><td></td></t=
+r><tr style=3D"height:5px"><td colspan=3D"9"></td></tr><tr style=3D"height:=
+1px"><td colspan=3D"8" style=3D"border-top:1px dashed #5E9E79;"></td><td></=
+td></tr><tr style=3D"height:15px"><td colspan=3D"2" rowspan=3D"2" style=3D"=
+background-color:#01652F; "><span style=3D"color:#FFFFFF;font-size:12px;lin=
+e-height:1.15;font-weight:bold;">&nbsp;FOR PAYMENT USE</span></td><td colsp=
+an=3D"2" style=3D"text-align:right;"><span style=3D"font-size:12px;line-hei=
+ght:1.15;font-weight:bold;">PTCL STN:</span></td><td colspan=3D"5"><span st=
+yle=3D"font-size:12px;line-height:1.15;">07018517013496</span></td></tr><tr=
+ style=3D"height:15px"><td colspan=3D"2" style=3D"text-align:right;"><span =
+style=3D"font-size:12px;line-height:1.15;font-weight:bold;">PTCL NTN:</span=
+></td><td colspan=3D"5"><span style=3D"font-size:12px;line-height:1.15;">08=
+01599-6</span></td></tr><tr style=3D"height:6px"><td colspan=3D"9"></td></t=
+r><tr style=3D"height:36px"><td></td><td colspan=3D"8"><img src=3D"data:ima=
+ge/png;base64,iVBORw0KGgoAAAANSUhEUgAAAc4AAAA2CAYAAABOUHlwAAACkklEQVR42u3VY=
+QtAQAwA0Pv/f5pSStrcFh8uPaVwY7dx3tiK2xjj2M/j67XzPIqN4qKxLE803o3Nxiqx1/Ns/vfa=
+K7VF98xyznp4j33Ts5X6O5tT9B6qtXzZ3y9qmz2n+p11vslKnX/v2dO6XrUP1VoqebKcb/933XX=
+cydF9F0/1ZP/m1ENwghOc4AQnOMEJTnCCE5zgBCc4wQlOcIITnOAEJzjBCU5wghOc4AQnOMEJTn=
+CCE5zgBCc4wQlOcIITnOAEJzjBCU5wghOc4AQnOMEJTnCCE5zgBCc4wQlOcIITnOAEJzjBCU5wg=
+hOc4AQnOMEJTnCCE5zgBCc4wQlOcIITnOAEJzjBCU5wghOc4AQnOMEJTnCCE5zgBCc4wQlOcIIT=
+nOAEJzjBCU5wghOc4AQnOMEJTnCCE5zgBCc4wQlOcIITnOAEJzjBCU5wghOc4AQnOMEJTnCCE5z=
+gBCc4wQlOcIITnOAEJzjBCU5wghOc4AQnOMEJTnCCE5zgBCc4wQlOcIITnOAEJzjBCU5wghOc4A=
+QnOMEJTnCCE5zgBCc4wQlOcIITnOAEJzjBCU5wghOc4AQnOMEJTnCCE5zgBCc4wQlOcIITnOAEJ=
+zjBCU5wghOc4AQnOMEJTnCCE5zgBCc4wQlOcIITnOAEJzjBCU5wghOc4AQnOMEJTnCCE5zgBCc4=
+wQlOcIITnOAEJzjBCU5wghOc4AQnOMEJTnCCE5zgBCc4wQlOcIITnOAEJzjBCU5wghOc4AQnOME=
+JTnCCE5zgBCc4wQlOcIITnOAEJzjBCU5wghOc4AQnOMEJTnCCE5zgBCc4wQlOcIITnOAEJzjBCU=
+5wghOc4AQnOMEJTnCCE5zgBCc4wQlOcIITnP+Ecwf1sopPmDt+HwAAAABJRU5ErkJggg=3D=3D"=
+style=3D"height:36px" alt=3D""/></td></tr><tr style=3D"height:2px"><td cols=
+pan=3D"9"></td></tr><tr style=3D"height:12px"><td colspan=3D"3"></td><td co=
+lspan=3D"2" rowspan=3D"3"><span style=3D"font-size:12px;line-height:1.15;">=
+Virtual Identity No:</span></td><td rowspan=3D"3" style=3D"text-align:right=
+;"><span style=3D"font-size:12px;line-height:1.15;">999157474</span></td><t=
+d rowspan=3D"3" style=3D"text-align:right;"><span style=3D"font-size:12px;l=
+ine-height:1.15;">Cheque No.:</span></td><td colspan=3D"2"></td></tr><tr st=
+yle=3D"height:1px"><td colspan=3D"3" rowspan=3D"3"><span style=3D"font-size=
+:12px;line-height:1.15;">&nbsp;&nbsp;Customer ID:&nbsp;0172902161863</span>=
+</td><td style=3D"border-top:1px dashed #000000;"></td><td></td></tr><tr st=
+yle=3D"height:1px"><td colspan=3D"2"></td></tr><tr style=3D"height:12px"><t=
+d colspan=3D"2" rowspan=3D"3"><span style=3D"font-size:12px;line-height:1.1=
+5;">Invoice #</span></td><td rowspan=3D"3" style=3D"text-align:right;"><spa=
+n style=3D"font-size:12px;line-height:1.15;">900000123171202</span></td><td=
+ rowspan=3D"3" style=3D"text-align:right;"><span style=3D"font-size:12px;li=
+ne-height:1.15;">Amount Paid:</span></td><td colspan=3D"2"></td></tr><tr st=
+yle=3D"height:1px"><td colspan=3D"3" rowspan=3D"3"><span style=3D"font-size=
+:12px;line-height:1.15;">&nbsp;&nbsp;Account ID:&nbsp;100006825108</span></=
+td><td style=3D"border-top:1px dashed #000000;"></td><td></td></tr><tr styl=
+e=3D"height:1px"><td colspan=3D"2"></td></tr><tr style=3D"height:12px"><td =
+colspan=3D"2" rowspan=3D"3"><span style=3D"font-size:12px;line-height:1.15;=
+">Billing Month:</span></td><td rowspan=3D"3" style=3D"text-align:right;"><=
+span style=3D"font-size:12px;line-height:1.15;">Sep-2024</span></td><td col=
+span=3D"3"></td></tr><tr style=3D"height:1px"><td colspan=3D"3"></td><td co=
+lspan=3D"3"></td></tr><tr style=3D"height:1px"><td colspan=3D"3" rowspan=3D=
+"2"><span style=3D"font-size:12px;line-height:1.15;">&nbsp;&nbsp;Phone No:&=
+nbsp;051-2161863</span></td><td colspan=3D"3"></td></tr><tr style=3D"height=
+:13px"><td colspan=3D"2" rowspan=3D"2"><span style=3D"font-size:12px;line-h=
+eight:1.15;font-weight:bold;">Due Date:</span></td><td rowspan=3D"2" style=
+=3D"text-align:right;"><span style=3D"font-size:12px;line-height:1.15;font-=
+weight:bold;">21-10-2024</span></td><td colspan=3D"3"></td></tr><tr style=
+=3D"height:1px"><td colspan=3D"3"></td><td colspan=3D"3"></td></tr><tr styl=
+e=3D"height:12px"><td colspan=3D"3" rowspan=3D"3"><span style=3D"font-size:=
+12px;line-height:1.15;">&nbsp;&nbsp;Scratch Card Payment ID:&nbsp;100006825=
+108</span></td><td colspan=3D"2" rowspan=3D"3"><span style=3D"font-size:12p=
+x;line-height:1.15;font-weight:bold;">Total Amount Due:</span></td><td rows=
+pan=3D"3" style=3D"text-align:right;"><span style=3D"font-size:12px;line-he=
+ight:1.15;font-weight:bold;">Rs. 6,100.00</span></td><td rowspan=3D"3" styl=
+e=3D"text-align:right;"><span style=3D"font-size:12px;line-height:1.15;">Si=
+gnature:</span></td><td colspan=3D"2"></td></tr><tr style=3D"height:1px"><t=
+d style=3D"border-top:1px dashed #000000;"></td><td></td></tr><tr style=3D"=
+height:1px"><td colspan=3D"2"></td></tr><tr style=3D"height:14px"><td colsp=
+an=3D"3" style=3D"vertical-align:bottom;"><span style=3D"font-size:12px;lin=
+e-height:1.15;">&nbsp;&nbsp;*For Tax detail, see backside of the bill</span=
+></td><td colspan=3D"2"><span style=3D"font-size:12px;line-height:1.15;">Pa=
+yable After Due Date:</span></td><td style=3D"text-align:right;"><span styl=
+e=3D"font-size:12px;line-height:1.15;">Rs. 6,410.00</span></td><td colspan=
+=3D"3"></td></tr><tr style=3D"height:78px"><td colspan=3D"9"></td></tr></ta=
+ble><br/><br/><a name=3D"JR_PAGE_ANCHOR_0_2"></a><table class=3D"jrPage" ce=
+llpadding=3D"0" cellspacing=3D"0" border=3D"0" style=3D"width:746px;font-fa=
+mily:Arial;table-layout:fixed;border-collapse:collapse;background-color:whi=
+te;"><tr style=3D"height:0"><td style=3D"width:252px"></td><td style=3D"wid=
+th:494px"></td></tr><tr style=3D"height:120px"><td colspan=3D"2"></td></tr>=
+<tr style=3D"height:1068px"><td colspan=3D"2"><div style=3D'width:746px;hei=
+ght:1068px;background-color:#FFFFFF;overflow:hidden;'><img src=3D'https://p=
+tcl.com.pk/Images/CBS/Bill_Back_side_V2_3.jpg' width=3D'750' height=3D'1068=
+'/></div></td></tr><tr style=3D"height:12px"><td colspan=3D"2"></td></tr><t=
+r style=3D"height:40px"><td><div style=3D'width:252px;height:40px;backgroun=
+d-color:#FFFFFF;overflow:hidden;'><span style=3D' color:#FFFFFF;font-size:1=
+0px;line-height:1.15;font-weight:bold;'><tr>
+                <td colspan=3D'3' style=3D'mso-line-height-rule:exactly; li=
+ne-height: 20px'>
+                <ul style=3D'padding: 0px; font-weight: bold;'>
+                <li>For Call Details of this bill, please <a style=3D'color=
+: #15c; text-decoration: underline;' href=3D'http://url1545.ptcl.net.pk/ls/=
+click?upn=3Du001.XQUVBEsN5FD6O4S54THMN6Nt8iWFUsC48CGt6U9DYvVoRGJ03oMbk6znXf=
+Xdq9dMpfzWffEq4C6Wq2-2Fo1BmtW4KaLcbz-2FG-2FunI8qoowciiLcMQ731w-2Bztch-2F-2B=
+Yfwcw5H4hJFEouQ6MDRZSQBcWtBDmIiczgFeCsog1eQu-2Bq3o4e1WIevHHUT8wi5v9kTXScbqA=
+Q-2FjofHSnZnqVnq-2FTPgtTP2RN5wQ2Lf-2BCvieevJaDrmF1ivaItm-2FpyJUIj2c6VdiNvSP=
+i7-2BSrbP5ujhRllpFUR1r-2FUnla8mmXyuObiNhESMpCrk6r05OYWjJAHXQZAtbbMJ_5ETSQ8-=
+2F-2BX5N0V8mn3M-2Fxw58ZnCdFPshJvTfQhxl9BffspB4Jh-2B2rvbfMLdH2cvKyTOygcfVmoy=
+e8XRQYULg88vFvgw6JOiHr2o-2B5rN8221bhoRQKwhvFJKKzD4QAGH88iUMY94rVJixr3GOYSuw=
+favYtGqBJ4dKwx2T7bwSGXOZsYYEKReS2T-2FI-2FcLVss4bJ-2BeVf0oL8ICrCGDeeWuajaUUC=
+-2B9-2BqwN25ryerEG-2Fq1vYNh91EIP1zuZegxHxA1KMuDP1WsFisduuLUkztrVxm-2FpHWwx2=
+3JTLd7v0lxPH3Ojf679QAxGtZ-2Bikf4hJNDb7MMMpH6-2BKOoFhV30r7xsDHmn-2BQwGc3-2BR=
+NUOJbTKRo-2Fn1z8S-2B66z-2BASw438l5dkv-2FvYt0Dd-2Fl60hN-2FwgApFEGxisXFa7YaUf=
+eHt8Jjwkk2TsBo-3D'>click here</a></li>
+                <li>To download and print, please <a style=3D'color: #15c; =
+text-decoration: underline;' href=3D'http://url1545.ptcl.net.pk/ls/click?up=
+n=3Du001.XQUVBEsN5FD6O4S54THMN6Nt8iWFUsC48CGt6U9DYvWguyrZ0WP0q1AxQDm-2FBXpM=
+9GUh3tL4ZP4er1624SslzKK4feXMVwNr-2Fvj5NbgDV1yqRuVhrahE-2B19Q9cCvDwuHrEOm3h7=
+bbxTOnFt7nWhP4HVir-2FfQ86CQY2rAcR93Wl-2FkBNGgV32UoSxqNqXNvEP-2FMzIBgCY6iMOG=
+qrgIchtUkBKf5dbSB-2F4WFAcQBjt7fgJ2f4URmRKG9eUZzd1gCTQR1WwnTkTx9ynr9zw-2Fy03=
+mEl3O3cPPQMo4VDHylkoiceb8TDHQqNJhrcqcphqKELe-2FqmS-_5ETSQ8-2F-2BX5N0V8mn3M-=
+2Fxw58ZnCdFPshJvTfQhxl9BffspB4Jh-2B2rvbfMLdH2cvKyTOygcfVmoye8XRQYULg88vFvgw=
+6JOiHr2o-2B5rN8221bhoRQKwhvFJKKzD4QAGH88iUMY94rVJixr3GOYSuwfavYtGqBJ4dKwx2T=
+7bwSGXOZsYYEKReS2T-2FI-2FcLVss4bJ-2BeVf0oL8ICrCGDeeWuajaUUC-2B9-2BqwN25ryer=
+EG-2Fq1vYNh91EIP1zuZegxHxA1KMuDP1WsFisduuLUkztrVxm-2Fh1HPv2pIaIzGeV4exWNb4F=
+43n9d5E-2FTm34diXWXqQd4mMX6poyB2gS2kPjoTyAoN7AMHzg5V-2B3MlUo9cyb7gK0etVWMq-=
+2FFYeBlL3CVSv10iH3qcv-2FZyjmmOjYzReg95ViHOtMhdh4dB0IohHPB-2BAFE-3D'>click h=
+ere</a></li>
+                <li>For PTCL Payment locations information, please <a style=
+=3D'color: #15c; text-decoration: underline;' href=3D'http://url1545.ptcl.n=
+et.pk/ls/click?upn=3Du001.XQUVBEsN5FD6O4S54THMN6Nt8iWFUsC48CGt6U9DYvVOZkqry=
+cRg2wbxQKteg3ofh6Z9vx3KkKOEEgEVhuy4cYzGjRdPfbwJ90Q9cVBGEeRG2Vr-2B-2BXoJMz1O=
+4yuBhKsbp7y4jvyKKvvAnD0bzy3QFqcQloj5Nn1I8T-2F5mNaXINY-3DsoTw_5ETSQ8-2F-2BX5=
+N0V8mn3M-2Fxw58ZnCdFPshJvTfQhxl9BffspB4Jh-2B2rvbfMLdH2cvKyTOygcfVmoye8XRQYU=
+Lg88vFvgw6JOiHr2o-2B5rN8221bhoRQKwhvFJKKzD4QAGH88iUMY94rVJixr3GOYSuwfavYtGq=
+BJ4dKwx2T7bwSGXOZsYYEKReS2T-2FI-2FcLVss4bJ-2BeVf0oL8ICrCGDeeWuajaUUC-2B9-2B=
+qwN25ryerEG-2Fq1vYNh91EIP1zuZegxHxA1KMuDP1WsFisduuLUkztrVxm-2Fq-2FzD2ZPHqpM=
+Tp-2Bk3oFz5dtLpZjxsmW9zvL4SDsgq2j2eWn9HkCw3OdA4n-2BWyUqRS2fEbyOTWqVYviecwuE=
+O2ydJ3jSUz4iwXzfn8lLVs-2FSLNBIhY8JEStbP-2BY5RgUjcBVSBsj8VW1kZq-2Bd-2BKTO2DM=
+c-3D'>click here</a></li>
+                <li>Pay online through your credit/debit card, please <a st=
+yle=3D'color: #15c; text-decoration: underline;' href=3D'http://url1545.ptc=
+l.net.pk/ls/click?upn=3Du001.XQUVBEsN5FD6O4S54THMN31F-2BEX728gSOnFufhpMSvif=
+-2FajLdKKZ9PKHrG837iiVBK-2FZRDACCcbrvZ8ky8fWRvB9-2FQZ9XkwHuAMdExvGytz6pE9y-=
+2FgXYSM-2FsQpkEoLE-2FnOPttWmp22VOpacYI9QmQOHSu0zTLRTUAFVU-2BTUSp5E-3DVusF_5=
+ETSQ8-2F-2BX5N0V8mn3M-2Fxw58ZnCdFPshJvTfQhxl9BffspB4Jh-2B2rvbfMLdH2cvKyTOyg=
+cfVmoye8XRQYULg88vFvgw6JOiHr2o-2B5rN8221bhoRQKwhvFJKKzD4QAGH88iUMY94rVJixr3=
+GOYSuwfavYtGqBJ4dKwx2T7bwSGXOZsYYEKReS2T-2FI-2FcLVss4bJ-2BeVf0oL8ICrCGDeeWu=
+ajaUUC-2B9-2BqwN25ryerEG-2Fq1vYNh91EIP1zuZegxHxA1KMuDP1WsFisduuLUkztrVxm-2F=
+j7hlVi6UtZMV-2FeM4-2BCFozvVU64txX0uKMxPTg3gA7XdLUiF-2B5TDDssgx1rDlC5I1tTVDm=
+xNJHs8pkHKd2q6mqT3AbdtgAFbcx8ukZ-2FWbBoLJdaQNCCX-2BMmQtS-2F4j9cWban4QID0DGH=
+DxUj18iqCtjc-3D'>click here</a></li><li>e-Bill does not belong to me <a sty=
+le=3D'color: #15c; text-decoration: underline;' href=3D'http://url1545.ptcl=
+.net.pk/ls/click?upn=3Du001.XQUVBEsN5FD6O4S54THMN6Nt8iWFUsC48CGt6U9DYvWKejH=
+pytBZ04OUZaMgFnd2PX-2Fl3uMgDIYQSrFZVKMYDKWv61-2BpCyMyxqTxKlo-2FUGmreqTTD2xe=
+Ig0OtInzTTu1BEApxGoMnpuDXCFs7RcJfvLhsHYsUPA-2F2wbm-2FKmat6JsS188c1c9rgYcOCf=
+e8xUOhFHdHnu88-2FyybMR9I8Zj5ChrLItvUmlmC86Jm7Sk-2BAsayFKl1Eq-2BuoORdjNoLeFQ=
+fKlwv9GfDzS3pMIDL2DfRPc9HI6kexL-2Bu3bPa2X87SQ-3DRQhn_5ETSQ8-2F-2BX5N0V8mn3M=
+-2Fxw58ZnCdFPshJvTfQhxl9BffspB4Jh-2B2rvbfMLdH2cvKyTOygcfVmoye8XRQYULg88vFvg=
+w6JOiHr2o-2B5rN8221bhoRQKwhvFJKKzD4QAGH88iUMY94rVJixr3GOYSuwfavYtGqBJ4dKwx2=
+T7bwSGXOZsYYEKReS2T-2FI-2FcLVss4bJ-2BeVf0oL8ICrCGDeeWuajaUUC-2B9-2BqwN25rye=
+rEG-2Fq1vYNh91EIP1zuZegxHxA1KMuDP1WsFisduuLUkztrVxm-2FmeeS0yidzhLTJz5CcKw4N=
+wtHOjAYNGVCc-2B9Dg2obbfR-2B1zKqb9XAirM-2FyPeUAnuCN0U8px5MjLDhqkDdQV5Gw0Tvpb=
+PZhMeoaggRL6IDL9GS4cghdkp-2Bq4o468fewrhRkfJhTdP-2BZMZq41WIqYd3VY-3D'>click =
+here</a></li>
+
+                    </ul>
+                    <div style=3D'display:none;'>&nbsp;</div>
+                </td>
+                </tr></span></div></td><td></td></tr><tr style=3D"height:20=
+px"><td colspan=3D"2"></td></tr></table><br/><br/></td><td width=3D"50%">&n=
+bsp;</td></tr></table><img src=3D"http://url1545.ptcl.net.pk/wf/open?upn=3D=
+u001.vVWhpWpyEql82izyaKEB3IMq2-2BYuePlXL-2FwMPCrnPFp9nODhFBulcL331hornMzgtj=
+AL7wsoLkoohx-2FtIao2xLrokDEDuN9q4PxWwqM-2B64XMwBu4agWqWnEtSH1q36WGBQEziZcp5=
+b4OS5QyuQHel2KuqIliJ480c0F8ImLN7LUoWGHQouAQVaIeqAyinhpAnKX29Bxz3ca7FDlk-2FC=
+7G-2FT15zOEncOVzWHNhgUVfDi5423eWETMhMI7M8qEyXwFhtveBGjiURy027wTp55VKy6BCRCt=
+K5rW2Xc2aSyXn9kRJPISB0PMMEwE1OD3rMBktSNIPBsLphXLwFOgcRf2g-2FhEjHpspI6WY4HRZ=
+pxvElpsfDIExVmWyTqtxqvqHkygIvdSwnUAqJdu1X4I0ybDAwy7n0DtyQwgVDEKaCn76HVU-3D"=
+ alt=3D"" width=3D"1" height=3D"1" border=3D"0" style=3D"height:1px !import=
+ant;width:1px !important;border-width:0 !important;margin-top:0 !important;=
+margin-bottom:0 !important;margin-right:0 !important;margin-left:0 !importa=
+nt;padding-top:0 !important;padding-bottom:0 !important;padding-right:0 !im=
+portant;padding-left:0 !important;"/></body></html>

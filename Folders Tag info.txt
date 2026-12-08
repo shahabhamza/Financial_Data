@@ -1,0 +1,43 @@
+Procurement: 
+	LCSC,JLC, PCB Invoice
+	Machinery Purchase Invoice
+	Local GST Invoices
+	Local Misc Invoices
+	ADM Invoices
+	Registration/Membership/Bill
+	Logistics Invoices and Duties
+	3 x head empty
+		
+Invoices Outward:
+	HIPL
+	AWC/PMO
+	InHealion
+	Local Misc Invoices
+	Bank Receipts
+	Services Invoices
+	Sample Invocies
+	3 x head empty	
+	
+HR: 
+	Employee Data
+	CVs
+	Clearance Form
+	Accounts/Salary
+	6 x Heads Empty	
+	
+	
+Correspondence: 
+	HIPL
+	SES
+	PSB
+	MTDC
+	AWC/PMO
+	DHL/UPS/Fedex
+	3 x head empty
+
+	
+Company: 
+	BoD Resolutions
+	Sales/I.T Tax submission
+	Contracts/Agreements
+	7 x head empty

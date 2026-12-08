@@ -1,0 +1,187 @@
+Employee ID,Scale,Employee ,Department,Post/Designation,Employment Status,Working Days,Present Days,Leave Days,Absent Days,Base Salary,Increment,Medical Allowance,Conveyance allowance,HRA,Performance Allowance,Bonus,Post Allowance,Overtime Hours,Overtime Rate,Misc Payment,Hostel Fee,EOBI Deduction,Deduction,PF Fund,Misc Deduction ,Loan Deduction,Income Tax,Net Salary
+AL-001,APS-9,Haseeb Ul Hassan,Administration Dept,CEO/Director,Director,24,24,0,0,112500,,,,42500,,,30000,,,,,,,,,,10000,175000
+AL-002,APS-9,Humayun Rashid,Administration Dept,CTO/Director,Director,24,24,0,0,112500,,,,0,,,25000,,,,,,,,,,4625,132875
+AL-006,APS-9,Ch Muhammad Abdullah Bajwa,Administration Dept,Director,Director,24,24,0,0,68000,,,,39000,,,20000,,,,,,,,,,3470,123530
+AL-009,APS-5,Naveed Rehman,Finance Dept ,Finance Manager,Contract,24,23,1,0,58000,,3000,7000,7000,,,,36,300,,2000,407,,,3125,,328,79940
+AL-103,APS-3,Kashif Ullah Khan,Finance Dept ,Accountant,Contract,24,20,4,0,53000,,2000,5000,5000,,,,23,200,,2000,407,,,3125,,176,63892
+AL-140,APS-5,Umair Ali,Finance Dept ,Finance Manager,Contract,24,24,0,0,58000,,3000,7000,7000,,,,3,300,,,407,,,,,229,75264
+AL-008,APS-3,Muhammad Ibrar,Administration Dept,Office Supervisor ,Contract,24,23,1,0,53000,,2000,5000,5000,,,5000,40,200,,,407,,,,,260,77333
+AL-010,APS-3,Naqqash Ahmad,Administration Dept,Office Supervisor ,Contract,24,17,7,0,53000,,2000,5000,5000,,,,26,200,,,407,,,,,182,69611
+AL-173,APS-P,Nouman Ayub,Administration Dept,HR Assistant,Probation,24,24,0,0,40000,,,,,,,,4,200,,,,,,,,0,40800
+AL-014,APS-1,Hafeez Ur Rehman,Administration Dept,Junior Assistant,Contract,24,23,1,0,33000,6600,2000,5000,5000,,,,43,200,,,407,,,,8333,82,51378
+AL-012,APS-1,Ghulam Murtaza,Administration Dept,Junior Assistant,Contract,24,23,1,0,33000,,2000,5000,5000,,,,50,200,,,407,,,,2000,30,52563
+AL-119,APS-1,Kaleem Ullah,Administration Dept,Junior Assistant,Contract,24,23,1,0,33000,,2000,5000,5000,,,,18,200,,,407,,,,,0,48193
+AL-013,APS-1,Gulzar Ahmad,Administration Dept,Junior Assistant,Contract,24,23,1,0,33000,,2000,5000,5000,,,,5,200,,,407,,,,,0,45593
+AL-031,APS-2,Muhammad Usman Awaisi,Administration Dept,HOD,Contract,24,17,7,0,43000,,2000,5000,5000,5000,,15000,,,9726,2000,407,,,,,327,81992
+AL-083,APS-3,Muhammad Ibtisam Farroq,Administration Dept,HOD,Contract,24,24,0,0,53000,,2000,5000,5000,,,15000,,,11700,,407,,,,,397,90896
+AL-077,APS-5,Israr Ahmed Khaliq,Administration Dept,Manager,Contract,24,3,21,0,58000,5800,3000,7000,7000,,,,1,300,23200,,407,,,,3500,643,99750
+AL-123,APS-3,Anwar Habib,Administration Dept,Office Supervisor ,Contract,24,24,0,0,53000,10600,2000,5000,5000,5000,,,14,200,,,407,,,,,314,82679
+AL-159,APS-1,Abubakar Malik,Administration Dept,Operation Officer ,Contract,24,22,2,0,33000,,2000,5000,5000,,,,10,200,,2000,407,,,,,0,44593
+AL-175,APS-P,Muhammad Wasif Fahad,Administration Dept,Operation Officer ,Probation,24,24,0,0,50000,,,,,,,,9,200,11500,,,,,,,133,63167
+AL-176,APS-P,Malik Muhammad Ibrahim,Administration Dept,Supply Chain - Assitant,Probation,24,20,4,0,50000,,,,,,,,6,200,11500,,,,,,,127,62573
+AL-115,APS-1,Muhammad Khalid,Administration Dept,Junior Assistant,Contract,24,17,7,0,33000,3300,2000,5000,5000,,,,85,200,,2000,407,,,,,133,62760
+AL-174,APS-P,Muhammad Asif,Administration Dept,Driver,Probation,24,24,0,0,35000,,,,,,,,19,200,40000,2000,,,,,,288,76512
+AL-185,APS-1,Inam Ullah,Administration Dept,Driver,Contract,24,24,0,0,33000,,2000,5000,5000,5000,,,6,200,,,407,,,,,0,50793
+AL-191,APS-P,Muhammad Azam,Administration Dept,Cleaner,Probation,19,19,0,0,35000,,,,,,,,,,,,,2500,,,,0,32500
+AL-003,APS-9,Muhammad Hamza Shahab,Electronics Dept,Director,Director,24,20,4,0,84600,,,,42900,,,25000,,,,,407,,,,,6275,145818
+AL-015,APS-7,Hamza Tahir,Electronics Dept,HOD,Contract,24,22,2,0,100000,,6000,9000,37000,26000,,15000,,,11600,,407,,,,,12720,191473
+AL-019,APS-5,Syed Danyal Shabab Hamdani,Electronics Dept,Junior Engineer,Contract,24,20,4,0,58000,5800,3000,7000,7000,,,,13,300,,,407,,,,,317,83976
+AL-020,APS-5,Syed Muhammad Ahmed Ali,Electronics Dept,Junior Engineer,Contract,24,17,7,0,58000,,3000,7000,7000,15000,,,49,300,,2000,407,,,,,687,101606
+AL-017,APS-5,Muhammad Muneeb Arshad,Electronics Dept,Junior Engineer,Contract,24,21,3,0,58000,,3000,7000,7000,,,,37,300,,2000,407,,,,,331,83362
+AL-016,APS-5,Muhammad Ibadullah Amir,Electronics Dept,Junior Engineer,Contract,24,21,3,0,58000,,3000,7000,7000,,,,52,300,,,407,,,,,376,89817
+AL-022,APS-5,Syed Taha Ali,Electronics Dept,Junior Engineer,Contract,24,11,13,0,58000,,3000,7000,7000,7000,,,86,300,,,407,,,,,1028,106365
+AL-023,APS-2,Muhammad Dilawar Shabir,Electronics Dept,Snr Tech,Contract,24,21,3,0,43000,8600,2000,5000,5000,5000,,5000,112,200,,2000,407,,,,,440,93153
+AL-109,APS-5,Muhammad Fahad,Electronics Dept,Junior Engineer,Contract,24,24,0,0,58000,,3000,7000,7000,,,,26,300,,2000,407,,,3125,,298,76970
+AL-120,APS-P,Muhammad Yousif,Electronics Dept,Junior Engineer,Probation,24,8,16,0,50000,,,,,,,,30,300,,,,,,,,90,58910
+AL-029,APS-P,Syed Haseeb Shah,Electronics Dept,Junior Engineer,Director,24,18,6,0,50000,,,,,,,,50,300,,2000,,,,3125,,150,59725
+AL-114,APS-1,Muhammad Ali Tariq,Electronics Dept,Technician,Contract,24,22,2,0,33000,,2000,5000,5000,,10000,,43,200,,,407,,,,,116,63077
+AL-069,APS-1,Khan Muhammad,Electronics Dept,Technician,Contract,24,21,3,0,33000,,2000,5000,5000,5000,,,66,200,,2000,407,,,,,92,60701
+AL-033,APS-1,Zeeshan Baig,Electronics Dept,Technician,Contract,24,22,2,0,33000,3300,2000,5000,5000,,,,40,200,7000,,407,,,,,113,62780
+AL-018,APS-5,Muhammad Fasih Ul Hassan,QC Department ,Junior Engineer,Contract,24,20,4,0,58000,,3000,7000,7000,,,,50,300,,,407,,,,,370,89223
+AL-026,APS-5,Muhammad Uzair,QC Department ,Junior Engineer,Contract,24,24,0,0,58000,,3000,7000,7000,,,,71,300,,,407,,,,,433,95460
+AL-030,APS-P,Muhammad Adeel Bashir,QC Department ,Junior Engineer,Probation,24,23,1,0,50000,,,,,,,,80,300,,,,,,,10000,240,63760
+AL-207,APS-P,Safwan Bin Umar,QC Department ,Trainee Technician,Probation ,16,16,0,0,30000,,,,,,,,2,200,,,,8100,,,,0,22300
+AL-184,APS-P,Syed Zaib-ul-Hassan,QC Department ,Trainee Technician,Probation ,24,24,0,0,50000,,,,,,,,19,200,,,,,,,,38,53762
+AL-206,APS-P,Muhammad Umar Tanveer,QC Department ,Trainee Technician,Probation ,16,16,0,0,30000,,,,,,,,2,200,,,,8100,,,,0,22300
+AL-004,APS-9,Waleed Ul Hassan,Mech Dept,Director,Director,24,24,0,0,63000,,,,40950,,,20000,,,,,,,,,,3135,120815
+AL-024,APS-5,Talha Bin Tahir,Mech Dept,Junior Engineer,Contract,24,10,14,0,58000,,3000,7000,7000,2100,,15000,,,,,407,,,,,391,91302
+AL-025,APS-5,Muhammad Nasih Ul Hassan,Mech Dept,Junior Engineer,Contract,24,22,2,0,58000,,3000,7000,7000,,,,43,300,,,407,,,,,349,87144
+AL-092,APS-2,Muhammad Azazz Rebani,Mech Dept,Senior Assistant,Contract,24,23,1,0,43000,8600,2000,5000,5000,6400,,,30,200,,,407,,,,,240,75353
+AL-096,APS-1,Faizan Ul Haq,Mech Dept,Trainee Technician,Contract,24,21,3,0,33000,6600,2000,5000,5000,,,,18,200,,,407,,,,5000,32,49761
+AL-134,APS-5,Muhammad Mahmood Ahmad,Mech Dept,Junior Engineer,Contract,24,22,2,0,58000,,3000,7000,7000,,,,95,300,,,,,,,,555,102945
+AL-210,Consultant,Abdul Ahad,Mech Dept,Consultant,Contract,24,24,0,0,60000,,,,,,,,,,,,,,,,,100,59900
+AL-036,APS-1,Zaigham Awais,Mech Dept,Technician,Contract,24,23,1,0,33000,,2000,5000,5000,,,,56,200,,,407,,,,,42,55751
+AL-143,APS-P,Ahmad Sher,Mech Dept,Technician,Contract,24,21,3,0,33000,,2000,5000,5000,,,,78,200,5200,2000,407,,,,,138,63255
+AL-169,APS-P,Usman Riaz,Mech Dept,Technician,Contract,24,23,1,0,33000,,2000,5000,5000,,,,43,200,,2000,407,,,,,16,51177
+AL-201,APS-P,Maryam Mustafa,Mech Dept,Junior Engineer,Probation,16,15,1,0,40000,,,,,,,,1,300,,,,10500,,,,0,29800
+AL-202,APS-P,Sidra Akhtar,Mech Dept,Junior Engineer,Probation,16,15,1,0,40000,,,,,,,,1,300,,,,10500,,,,0,29800
+AL-213,APS-P,Dilawar Nasir,Mech Dept,Technician,Probation,7,2,5,0,30000,,,,,,,,,,,,,20700,,,,0,9300
+AL-005,APS-9,Muhammad Rabbani,Production and Integration Dept,Director,Director,24,24,0,0,85000,,,,,,,20000,,,,,,,,,,1050,103950
+AL-028,APS-5,Omer Hayat Awan,Harness Production Dept ,HOD,Contract,24,21,3,0,58000,5800,3000,7000,7000,10000,,15000,,,39810,2000,407,,,,50000,4967,88236
+AL-027,APS-5,Hafiz Muhammad Jawad Khalid,Harness Production Dept ,Junior Engineer,Contract,24,24,0,0,58000,,3000,7000,7000,,,,135,300,,,407,,,,,1875,113218
+AL-043,APS-1,Muhammad Hamza Bashir,Harness Production Dept ,Technician,Contract,24,22,2,0,33000,,2000,5000,5000,,,,121,200,4000,,407,,,,,212,72581
+AL-035,APS-1,Asad Ullah,Harness Production Dept ,Technician,Contract,24,19,5,0,33000,,2000,5000,5000,,,,134,200,5000,2000,407,,,,,228,74165
+AL-046,APS-1,Muhammad Shoaib,Harness Production Dept ,Technician,Contract,24,21,3,0,33000,,2000,5000,5000,,,,158,200,,2000,407,,,,,226,73967
+AL-048,APS-1,Muhammad Saad Khaliq,Harness Production Dept ,Technician,Contract,24,22,2,0,33000,,2000,5000,5000,,,,131,200,,2000,407,,,,,172,68621
+AL-032,APS-2,Muhammad Rizwan,Harness Production Dept ,Technician,Contract,24,24,0,0,43000,,2000,5000,5000,5000,,5000,130,200,,,407,,,,5000,390,85203
+AL-044,APS-1,Muhammad Sheraz,Harness Production Dept ,Technician,Contract,24,22,2,0,33000,,2000,5000,5000,,,,86,200,,,407,,,,,102,61691
+AL-038,APS-1,Shamsur Rehman,Harness Production Dept ,Technician,Contract,24,22,2,0,33000,,2000,5000,5000,,,,67,200,,,407,,,,,64,57929
+AL-047,APS-1,Malik Muhammad Hammad,Harness Production Dept ,Technician,Contract,24,23,1,0,33000,,2000,5000,5000,,,,126,200,,2000,407,,,,,162,67631
+AL-039,APS-1,Danish Hameed Khan,Harness Production Dept ,Technician,Contract,24,17,7,0,33000,,2000,5000,5000,,,,49,200,,2000,407,,,,,8,52385
+AL-055,APS-1,Taha Mujahid,Harness Production Dept ,Technician,Contract,24,24,0,0,33000,,2000,5000,5000,,,,107,200,,,407,,,,,144,65849
+AL-054,APS-1,Faheem Akhtar,Harness Production Dept ,Technician,Contract,24,24,0,0,33000,,2000,5000,5000,,,,52,200,,2000,407,,,,,14,52979
+AL-049,APS-1,Abdul Munem,Harness Production Dept ,Technician,Contract,24,19,5,0,33000,,2000,5000,5000,,,,65,200,,2000,407,,,,,40,55553
+AL-050,APS-1,Muhammad Junaid,Harness Production Dept ,Technician,Contract,24,23,1,0,33000,,2000,5000,5000,,,,149,200,,2000,407,,,,,208,72185
+AL-056,APS-1,Abdul Mohamin,Harness Production Dept ,Technician,Contract,24,21,3,0,33000,,2000,5000,5000,,,,125,200,,2000,407,,,,,160,67433
+AL-057,APS-1,Abdul Hannan Rabbani,Harness Production Dept ,Technician,Contract,24,21,3,0,33000,,2000,5000,5000,,,,32,200,,,407,,,,7000,0,43993
+AL-051,APS-1,Muhammad Tayyab Hassan,Harness Production Dept ,Technician,Contract,24,23,1,0,33000,,2000,5000,5000,,,,67,200,,,407,,,,,64,57929
+AL-058,APS-1,Awais Ali,Harness Production Dept ,Technician,Contract,24,16,8,0,33000,,2000,5000,5000,,,,17,200,,,407,,,,,0,47993
+AL-052,APS-1,Saif Ali,Harness Production Dept ,Technician,Contract,24,22,2,0,33000,,2000,5000,5000,,,,25,200,,,407,,,,,0,49593
+AL-085,APS-1,Muhammad Adeel,Harness Production Dept ,Technician,Contract,24,21,3,0,33000,,2000,5000,5000,,,,138,200,,2000,407,,,,,186,70007
+AL-088,APS-1,Muhammad Aliyan Aamir,Harness Production Dept ,Technician,Contract,24,18,6,0,33000,,2000,5000,5000,,,,46,200,,,407,,,,,22,53771
+AL-084,APS-1,Muhammad Saeed,Harness Production Dept ,Technician,Contract,24,22,2,0,33000,,2000,5000,5000,,,,138,200,,2000,407,,,,,186,70007
+AL-089,APS-1,Muhammad Haseeb,Harness Production Dept ,Technician,Contract,24,23,1,0,33000,,2000,5000,5000,5000,,,83,200,,,407,,,,,146,66047
+AL-097,APS-P,Muhammad Huzaifa,Harness Production Dept ,Technician,Contract,24,24,0,0,33000,,2000,5000,5000,,,,118,200,,2000,407,,,,,146,66047
+AL-093,APS-1,Aman Mumtaz,Harness Production Dept ,Technician,Contract,24,24,0,0,33000,,2000,5000,5000,,,5000,122,200,,,407,,,,,224,73769
+AL-094,APS-1,Muhammad Usman Latif,Harness Production Dept ,Technician,Probation,24,23,1,0,30000,,,,,,,,77,200,,2000,407,,,,,0,42993
+AL-110,APS-1,Muhammad Ibrahim,Harness Production Dept ,Technician,Contract,24,21,3,0,33000,,2000,5000,5000,,,,77,200,,,407,,,,,84,59909
+AL-111,APS-1,Muhammad Hassam Ud Din,Harness Production Dept ,Technician,Contract,24,20,4,0,33000,,2000,5000,5000,,,,76,200,,,407,,,,,82,59711
+AL-112,APS-1,Muhammad Mughira Hassan,Harness Production Dept ,Technician,Contract,24,20,4,0,33000,,2000,5000,5000,,,,62,200,,,407,,,,,54,56939
+AL-113,APS-1,Muhammad Idrees,Harness Production Dept ,Technician,Contract,24,24,0,0,33000,,2000,5000,5000,,,,55,200,,2000,407,,,,,20,53573
+AL-116,APS-1,Muhammad Yasir Hussain,Harness Production Dept ,Technician,Contract,24,20,4,0,33000,,2000,5000,5000,,,,44,200,,2000,407,,,,,0,51393
+AL-117,APS-1,Muhammad Hasnain,Harness Production Dept ,Technician,Contract,24,23,1,0,33000,,2000,5000,5000,,,,82,200,,2000,407,,,,,74,58919
+AL-118,APS-1,Muhammad Safwan,Harness Production Dept ,Technician,Contract,24,22,2,0,33000,,2000,5000,5000,,,,82,200,,2000,407,,,,,74,58919
+AL-126,APS-1,Saim Nasir,Harness Production Dept ,Technician,Contract,24,23,1,0,33000,,2000,5000,5000,,,,74,200,,,407,,,,,78,59315
+AL-124,APS-1,Muhammad Ammar Hussain,Harness Production Dept ,Technician,Contract,24,20,4,0,33000,,2000,5000,5000,,,,93,200,,,407,,,,,116,63077
+AL-125,APS-1,Aqeel Ur Rehman,Harness Production Dept ,Technician,Contract,24,23,1,0,33000,,2000,5000,5000,,,,75,200,,,407,,,,,80,59513
+AL-138,APS-1,Muhammad Waqas,Harness Production Dept ,Technician,Contract,24,23,1,0,33000,,2000,5000,5000,,,5000,130,200,,2000,407,,,,,220,73373
+AL-133,APS-1,Jamshaid Iqbal,Harness Production Dept ,Technician,Contract,24,17,7,0,33000,,2000,5000,5000,,,,110,200,,2000,407,,,,,130,64463
+AL-144,APS-1,Arsalan Hafeez,Harness Production Dept ,Technician,Contract,24,24,0,0,33000,,2000,5000,5000,,,,48,200,,,407,,,,,26,54167
+AL-145,APS-1,Hassan Ullah,Harness Production Dept ,Technician,Contract,24,19,5,0,33000,,2000,5000,5000,,,,71,200,,,407,,,,,72,58721
+AL-148,APS-1,Muhammad Adnan,Harness Production Dept ,Technician,Contract,24,23,1,0,33000,,2000,5000,5000,,,,94,200,,,407,,,,,118,63275
+AL-147,APS-P,Asif Rehman,Harness Production Dept ,Technician,Probation,24,23,1,0,50000,,,,,,,,71,200,,,,,,,,142,64058
+AL-146,APS-1,Azfar Ahmad Khan,Harness Production Dept ,Technician,Contract,24,24,0,0,33000,,2000,5000,5000,,,,47,200,,,407,,,,,24,53969
+AL-150,APS-1,Syed Mohsin Shah,Harness Production Dept ,Technician,Contract,24,24,0,0,33000,,2000,5000,5000,,,,105,200,,2000,407,,,,,120,63473
+AL-153,APS-1,Imdad Ullah,Harness Production Dept ,Technician,Contract,24,23,1,0,33000,,2000,5000,5000,,,,103,200,5000,,407,,,,,186,70007
+AL-177,APS-1,Qalaba Abbas,Harness Production Dept ,Technician,Contract,24,23,1,0,33000,,2000,5000,5000,,,,53,200,,,407,,,,,36,55157
+AL-172,APS-P,Syed Farhat Abbas,Harness Production Dept ,Trainee Technician,Probation ,24,22,2,0,30000,,,,,,,,15,200,11500,,,,,,,0,44500
+AL-178,APS-P,Abdul Waris,Harness Production Dept ,Trainee Technician,Probation ,24,24,0,0,30000,,,,,,,,105,200,6900,2000,,,,,,59,55841
+AL-181,APS-P,Osama Kamal,Harness Production Dept ,Junior Engineer,Probation ,24,22,2,0,50000,,,,,,,,57,300,11500,,,,,,,286,78314
+AL-182,APS-P,Muhammad Huzaifa Naeem,Harness Production Dept ,Trainee Technician,Probation ,24,22,2,0,30000,,,,,,,,39,200,,,,,,,,0,37800
+AL-183,APS-P,Aleem Ahmed,Harness Production Dept ,Trainee Technician,Probation ,24,20,4,0,30000,,,,,,,,43,200,,,,,,,,0,38600
+AL-187,APS-P,Moiz Abdullah,Harness Production Dept ,Trainee Technician,Probation ,18,18,0,0,30000,,,,,,,,10,200,,2000,,5800,,,,0,24200
+AL-188,APS-P,Fahad Abdullah,Harness Production Dept ,Trainee Technician,Probation ,18,14,4,0,30000,,,,,,,,10,200,,2000,,5800,,,,0,24200
+AL-189,APS-P,Muhammad Zeeshan,Harness Production Dept ,Trainee Technician,Probation ,22,20,2,0,30000,,,,,,,,44,200,,,,,,,,0,38800
+AL-190,APS-P,Wali Ahmed,Harness Production Dept ,Trainee Technician,Probation ,22,18,4,0,30000,,,,,,,,24,200,,,,,,,,0,34800
+AL-192,APS-P,Adeel Ur Rehman,Harness Production Dept ,Trainee Technician,Probation ,19,17,2,0,30000,,,,,,,,26,200,,,,4600,,,,0,30600
+AL-198,APS-P,Saad Miraj,Harness Production Dept ,Trainee Technician,Probation ,17,17,0,0,30000,,,,,,,,9,200,,,,6900,,,,0,24900
+AL-199,APS-P,Ashiyan Khan,Harness Production Dept ,Trainee Technician,Probation ,17,17,0,0,30000,,,,,,,,11,200,,,,6900,,,,0,25300
+AL-200,APS-P,Faizan Khan,Harness Production Dept ,Trainee Technician,Probation ,17,17,0,0,30000,,,,,,,,11,200,,,,6900,,,,0,25300
+AL-216,APS-P,Muhammad Noman Azam Hashmi,Harness Production Dept ,Trainee Technician,Probation ,6,1,5,0,30000,,,,,,,,,,,,,20700,,,,0,9300
+AL-061,APS-5,Abdur Rehman,Module Production Department ,HOD,Contract,24,22,2,0,58000,,3000,7000,7000,,,15000,,,8200,2000,407,,,,,432,95361
+AL-106,APS-5,Muhammad Husnain Paris,Module Production Department ,Junior Engineer,Contract,24,21,3,0,58000,,3000,7000,7000,,,,29,300,,2000,407,,,,5000,287,76006
+AL-132,APS-P,Shujahat Ali Khan,Module Production Department ,Junior Engineer ,Contract,24,23,1,0,50000,,,,,,,,51,300,,,407,,,,,153,64740
+AL-160,APS-P,Syed Muhammad Moazzam Ali Naqvi,Module Production Department ,Junior Engineer,Probation,24,20,4,0,50000,,,,,,,,16,300,,,,,,,,48,54752
+AL-151,APS-P,Amama Iqbal,Module Production Department ,Junior Engineer,Probation,24,23,1,0,50000,,,,,,,,16,300,,,,,,,,48,54752
+AL-171,APS-P,Muhammad Sameer,Module Production Department ,Junior Engineer,Probation,24,22,2,0,50000,,,,,,,,2,300,,,,,,,,6,50594
+AL-180,APS-P,Muhammad Atif Ali,Module Production Department ,Junior Engineer,Probation,24,23,1,0,50000,,,,,,,,10,300,,2000,,,,,,10,50990
+AL-064,APS-1,Muhammad Haris Bashir,Module Production Department ,Technician,Contract,24,21,3,0,33000,,2000,5000,5000,5000,,5000,19,200,,,407,,,,,68,58325
+AL-062,APS-1,Saif Ali,Module Production Department ,Technician,Contract,24,23,1,0,33000,,2000,5000,5000,5000,,5000,20,200,,,407,,,,,70,58523
+AL-067,APS-1,Muhammad Idrees,Module Production Department ,Technician,Contract,24,20,4,0,33000,,2000,5000,5000,5000,,5000,128,200,,2000,407,,,,5000,266,72927
+AL-070,APS-1,Husnain Ali,Module Production Department ,Technician,Contract,24,22,2,0,33000,,2000,5000,5000,,,,19,200,,,407,,,,,0,48393
+AL-074,APS-1,Muhammad Amin,Module Production Department ,Technician,Contract,24,20,4,0,33000,,2000,5000,5000,,,,57,200,,2000,407,,,,,24,53969
+AL-053,APS-1,Shahwaiz Hassan,Module Production Department ,Technician,Contract,24,21,3,0,33000,,2000,5000,5000,,,,9,200,,2000,407,,,,,0,44393
+AL-045,APS-1,Usama Safdar,Module Production Department ,Technician,Contract,24,20,4,0,33000,,2000,5000,5000,,,,99,200,,,407,,,,5000,128,59265
+AL-072,APS-1,Absham Abbasi,Module Production Department ,Technician,Contract,24,24,0,0,33000,,2000,5000,5000,,,,97,200,,2000,407,,,,,104,61889
+AL-065,APS-1,Shahzaib Khalid,Module Production Department ,Technician,Contract,24,22,2,0,33000,,2000,5000,5000,,,,26,200,,,407,,,,,0,49793
+AL-099,APS-1,Muhammad Nouman,Module Production Department ,Technician,Contract,24,24,0,0,33000,,2000,5000,5000,,,,65,200,,,407,,,,,60,57533
+AL-091,APS-1,Muhammad Ahsan Shah,Module Production Department ,Technician,Contract,24,18,6,0,33000,,2000,5000,5000,,,,27,200,,,407,,,,10000,0,39993
+AL-107,APS-1,Anees Bin Zahoor,Module Production Department ,Technician,Contract,24,15,9,0,33000,,2000,5000,5000,,,,45,200,,,407,,,,,20,53573
+AL-203,APS-1,Muhammad Asim,Module Production Department ,Technician,Contract,17,9,8,0,33000,,2000,5000,5000,,,,58,200,,2000,407,,,,,26,54167
+AL-122,APS-1,Faizan Ullah,Module Production Department ,Technician,Contract,24,22,2,0,33000,,2000,5000,5000,,,,33,200,,,407,,,,,0,51193
+AL-135,APS-1,Umar Zahid,Module Production Department ,Technician,Contract,24,24,0,0,33000,,2000,5000,5000,,,,124,200,,2000,407,,,,,158,67235
+AL-131,APS-1,Muhammad Samiullah Khan,Module Production Department ,Technician,Contract,24,19,5,0,33000,,2000,5000,5000,,,,42,200,,,407,,,,,14,52979
+AL-141,APS-1,Muhammad Haris Aamir,Module Production Department ,Technician,Contract,24,21,3,0,33000,,2000,5000,5000,,,,67,200,,,407,,,,,64,57929
+AL-142,APS-1,Muhammad Ishfaq,Module Production Department ,Technician,Contract,24,19,5,0,33000,,2000,5000,5000,,,,66,200,,,407,,,,,62,57731
+AL-087,APS-1,Afzaal Ahmed,Module Production Department ,Technician,Contract,24,22,2,0,33000,,2000,5000,5000,,,,106,200,,2000,407,,,,,122,63671
+AL-149,APS-1,Saif Ur Rehman,Module Production Department ,Technician,Contract,24,23,1,0,33000,,2000,5000,5000,,,,3,200,,,407,,,,,0,45193
+AL-152,APS-1,Syed Wajih Ul Hassan Shah,Module Production Department ,Technician,Contract,24,18,6,0,33000,,2000,5000,5000,,,,7,200,,,407,,,,,0,45993
+AL-154,APS-P,Muhammad Awais Awan,Module Production Department ,Trainee Technician,Probation,24,22,2,0,30000,,,,,,,,7,200,,,,,,,,0,31400
+AL-155,APS-P,Sana Ur Rehman Farooqi,Module Production Department ,Trainee Technician,Probation,24,19,5,0,30000,,,,,,,,3,200,,,,,,,,0,30600
+AL-162,APS-1,Muhammad Hamza Afzaal,Module Production Department ,Technician,Contract,24,22,2,0,33000,,2000,5000,5000,,,,3,200,,,407,,,,,0,45193
+AL-161,APS-1,Ahmad Iqbal,Module Production Department ,Technician,Contract,24,24,0,0,33000,,2000,5000,5000,,,,72,200,,,407,,,,,74,58919
+AL-164,APS-P,Muhammad Anees Nasir,Module Production Department ,Trainee Technician,Probation,24,22,2,0,30000,,,,,,,,61,200,,2000,,,,,,0,40200
+AL-163,APS-1,Saad Ullah,Module Production Department ,Technician,Contract,24,20,4,0,33000,,2000,5000,5000,,,,21,200,,2000,407,,,,,0,46793
+AL-168,APS-1,Sumair Ali,Module Production Department ,Technician,Contract,24,22,2,0,33000,,2000,5000,5000,,,,63,200,,2000,407,,,,,36,55157
+AL-167,APS-P,Zeeshan Ali,Module Production Department ,Trainee Technician,Probation,24,21,3,0,30000,,,,,,,,37,200,,,,,,,,0,37400
+AL-170,APS-1,Bilal Ahmed,Module Production Department ,Technician,Contract,24,24,0,0,33000,,2000,5000,5000,,,,23,200,,,407,,,,,0,49193
+AL-179,APS-P,Raja Kaif,Module Production Department ,Trainee Technician,Probation,24,24,0,0,30000,,,,,,,,85,200,,2000,,,,,,0,45000
+AL-073,APS-P,Abdul Karim,Module Production Department ,Technician,Probation ,24,17,7,0,30000,,,,,,,,25,200,,,,,,,,0,35000
+AL-186,APS-P,Usman Ghani,Module Production Department ,Trainee Technician,Probation ,20,17,3,0,30000,,,,,,,,4,200,,,,2300,,,,0,28500
+AL-121,APS-P,Muhammad Asim,Module Production Department ,Trainee Technician,Probation ,24,20,4,0,30000,,,,,,,,4,200,,,,5800,,,,0,25000
+AL-208,APS-P,Faizan Ali,Module Production Department ,Trainee Technician,Probation ,11,10,1,0,30000,,,,,,,,,,,,,15000,,,,0,15000
+AL-215,APS-P,Asad Ali,Module Production Department ,Trainee Technician,Probation ,21,0,21,0,30000,,,,,,,,,,,2000,,,,,,0,28000
+AL-211,APS-P,Usman Ahmed,Module Production Department ,Trainee Technician,Probation ,12,4,8,0,30000,,,,,,,,,,,,,13800,,,,0,16200
+AL-205,APS-P,Muhammad Afzaal,Module Production Department ,Trainee Technician,Probation ,18,15,3,0,30000,,,,,,,,7,200,,,,6900,,,,0,24500
+AL-212,APS-P,Shahzaib Zahoor,Module Production Department ,Trainee Technician,Probation ,6,0,6,0,30000,,,,,,,,,,,,,21900,,,,0,8100
+AL-127,APS-1,Muhammad Bilal,Module Production Department ,Technician,Contract,24,22,2,0,33000,,2000,5000,5000,,,,36,200,,,407,,,,,2,51791
+AL-007,APS-6,Dawood Khalid,Software Dept,Senior Engineer,Contract,24,24,0,0,91500,14300,4000,7000,,15000,,20000,,,,,407,,,,,5758,145635
+AL-075,APS-5,Muhammad Hamza Yasin,Software Dept,Junior Engineer,Contract,24,20,4,0,58000,5800,3000,7000,7000,,,,5,300,23200,2000,407,,,,,775,102318
+AL-076,APS-5,Waleed Bin Atta,Software Dept,Junior Engineer,Contract,24,19,5,0,58000,,3000,7000,7000,,,,,,,,407,,,,,220,74373
+AL-102,APS-3,Shah Jahangir,Software Dept,Assitant Foreman ,Contract,24,24,0,0,53000,,2000,5000,5000,5000,,,4,200,,,407,,,,,188,70205
+AL-139,Consultant,Muhammad Daniyal,Software Dept,Consultant,Probation,24,10,14,0,40000,,,,,,,,,,,,,,,,,0,40000
+AL-129,APS-P,Sameer Waseem,Software Dept,Internee ,Internship,24,11,13,0,30000,,,,,,,,,,,,,,,,,0,30000
+AL-128,APS-P,Wasil Nadeem,Software Dept,Internee ,Internship,24,13,11,0,30000,,,,,,,,,,,,,,,,,0,30000
+AL-137,APS-5,Khizar Naeem,Software Dept,Junior Engineer,Contract,24,24,0,0,58000,,3000,7000,7000,,,,,,,,407,,,,,220,74373
+AL-209,APS-4,Muhammad Abdullah,Synergy Mechanics,HOD,Contract,24,0,24,0,73000,36500,2000,5000,5000,21000,,15000,,,,2000,,,,,,6605,148895
+AL-082,APS-2,Muhammad Sujah Abbas,Synergy Mechanics,Senior Technician,Contract,24,0,24,0,43000,8600,2000,5000,5000,7400,,,40,200,1000,2000,,,,,,280,77720
+AL-079,APS-1,Najam Ali,Synergy Mechanics,Trainee Technician,Contract,24,21,3,0,33000,,2000,5000,5000,,,,,,500,2000,,,,,,0,43500
+AL-086,APS-1,Mustehsan Nisar,Synergy Mechanics,Trainee Technician,Contract,24,19,5,0,33000,,2000,5000,5000,,,,,,500,2000,,,,,,0,43500
+AL-101,APS-1,Muhammad Jalal,Synergy Mechanics,Trainee Technician,Contract,24,22,2,0,33000,,2000,5000,5000,,,,20,200,500,2000,,,,,,0,47500
+AL-098,APS-1,Sana Ullah,Synergy Mechanics,Trainee Technician,Contract,24,22,2,0,33000,,2000,5000,5000,,,,,,,,,,,,,0,45000
+AL-194,APS-1,Syed Furqan Shah,Synergy Mechanics,Trainee Technician,Contract,24,22,2,0,33000,,2000,5000,5000,,,,4,200,500,2000,,,,,,0,44300
+AL-196,APS-P,Haris Mehmood,Synergy Mechanics,Trainee Technician,Probation,24,22,2,0,20000,,,,,5000,,,3,200,,,,,,,,0,25600
+AL-193,APS-P,Zahid Rasheed Abbassi,Synergy Mechanics,Trainee Technician,Probation,24,23,1,0,20000,,,,,,,,,,,2000,,,,,,0,18000
+AL-204,APS-1,Haleem Gul,Synergy Mechanics,Office Boy,Contract,24,10,14,0,33000,,2000,5000,5000,,,,,,500,2000,,,,,,0,43500
+AL-195,APS-P,Waleed Sadat,Synergy Mechanics,Trainee Technician,Probation,24,22,2,0,43000,,,,,,,,12.5,200,,2000,,,,,,0,43500
+AL-197,APS-P,Hamza Munir Abbasi,Synergy Mechanics,Trainee Technician,Probation,24,1,23,0,20000,,,,,,,,,,,2000,,,,,,0,18000
